@@ -11,10 +11,18 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
-      - run: |
+      - name: Build
+        run: |
+          GW=$(find . -name gradlew -not -path './.git/*' | head -n 1)
+          if [ -z "$GW" ]; then
+            echo "gradlew not found. Files in repo:"
+            ls -R | head -50
+            exit 1
+          fi
+          cd "$(dirname "$GW")"
           chmod +x gradlew
           ./gradlew build --no-daemon
       - uses: actions/upload-artifact@v4
         with:
           name: megumihand-jar
-          path: build/libs/*.jar
+          path: "**/build/libs/*.jar"
