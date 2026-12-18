@@ -1,0 +1,28 @@
+{
+  "item.megumihand.megumi_hand": "Megumi's Hand",
+  "itemGroup.megumihand": "Megumi's Hand",
+
+  "tooltip.megumihand.description": "A shadow hand-sign that calls forth shikigami.",
+  "tooltip.megumihand.use": "Right-click: cast the selected move",
+  "tooltip.megumihand.cycle": "Shift + right-click: switch move",
+
+  "message.megumihand.selected": "Selected move: %s",
+  "message.megumihand.cooldown": "%s is recharging: %ss",
+  "message.megumihand.no_target": "No target in range!",
+  "message.megumihand.low_health": "Not enough life force to summon Mahoraga!",
+
+  "move.megumihand.divine_dogs": "Divine Dogs",
+  "move.megumihand.nue": "Nue Flight",
+  "move.megumihand.toad": "Toad",
+  "move.megumihand.max_elephant": "Max Elephant",
+  "move.megumihand.rabbit_escape": "Rabbit Escape",
+  "move.megumihand.wells_abyss": "Well's Unknown Abyss (Toad + Nue)",
+  "move.megumihand.lurking_shadow": "Lurking Shadow",
+  "move.megumihand.mahoraga": "Mahoraga",
+  "move.megumihand.chimera_shadow_garden": "Domain: Chimera Shadow Garden",
+
+  "shikigami.megumihand.divine_dog_black": "Divine Dog (Black)",
+  "shikigami.megumihand.divine_dog_white": "Divine Dog (White)",
+  "shikigami.megumihand.nue": "Nue",
+  "shikigami.megumihand.mahoraga": "Mahoraga"
+}

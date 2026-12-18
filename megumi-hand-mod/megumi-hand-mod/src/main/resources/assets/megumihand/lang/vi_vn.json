@@ -1,0 +1,28 @@
+{
+  "item.megumihand.megumi_hand": "Bàn Tay Megumi",
+  "itemGroup.megumihand": "Bàn Tay Megumi",
+
+  "tooltip.megumihand.description": "Thủ ấn bóng tối dùng để triệu hồi Thức Thần.",
+  "tooltip.megumihand.use": "Chuột phải: dùng chiêu đang chọn",
+  "tooltip.megumihand.cycle": "Shift + chuột phải: đổi chiêu",
+
+  "message.megumihand.selected": "Chiêu đang chọn: %s",
+  "message.megumihand.cooldown": "%s đang hồi chiêu: %s giây",
+  "message.megumihand.no_target": "Không có mục tiêu trong tầm!",
+  "message.megumihand.low_health": "Không đủ sinh lực để triệu hồi Mahoraga!",
+
+  "move.megumihand.divine_dogs": "Thần Khuyển (Divine Dogs)",
+  "move.megumihand.nue": "Nue Bay (Nue Flight)",
+  "move.megumihand.toad": "Cóc (Toad)",
+  "move.megumihand.max_elephant": "Voi Khổng Lồ (Max Elephant)",
+  "move.megumihand.rabbit_escape": "Thỏ Tẩu Thoát (Rabbit Escape)",
+  "move.megumihand.wells_abyss": "Đáy Giếng Vô Định (Toad + Nue)",
+  "move.megumihand.lurking_shadow": "Ẩn Bóng (Lurking Shadow)",
+  "move.megumihand.mahoraga": "Mahoraga",
+  "move.megumihand.chimera_shadow_garden": "Lãnh Địa: Vườn Bóng Hợp Thể (Chimera Shadow Garden)",
+
+  "shikigami.megumihand.divine_dog_black": "Thần Khuyển Đen",
+  "shikigami.megumihand.divine_dog_white": "Thần Khuyển Trắng",
+  "shikigami.megumihand.nue": "Nue",
+  "shikigami.megumihand.mahoraga": "Mahoraga"
+}

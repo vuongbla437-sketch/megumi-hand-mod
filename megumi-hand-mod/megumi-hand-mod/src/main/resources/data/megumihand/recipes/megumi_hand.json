@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BIB",
+    "IEI",
+    "BIB"
+  ],
+  "key": {
+    "B": { "item": "minecraft:bone" },
+    "I": { "item": "minecraft:ink_sac" },
+    "E": { "item": "minecraft:ender_eye" }
+  },
+  "result": {
+    "item": "megumihand:megumi_hand"
+  }
+}
